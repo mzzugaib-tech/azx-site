@@ -1,0 +1,219 @@
+{
+  "empresa": {
+    "nome": "AZX Construtora",
+    "slogan": "Sonhos de concreto feitos para durar.",
+    "apoio": "Construção civil, infraestrutura e manutenção em Ilhéus e no sul da Bahia.",
+    "whatsapp_display": "(73) 98847-7695",
+    "whatsapp_numero": "5573988477695",
+    "telefone_e164": "+55-73-98847-7695",
+    "email": "comercial@azxconstrutora.com.br",
+    "site_pdf": "azxconstrutora.com.br",
+    "base_url": "https://www.azxconstrutora.com.br",
+    "endereco": {"rua": "Rua Maria Amélia Pacheco Soub, 234", "bairro": "Boa Vista", "cidade": "Ilhéus", "uf": "BA", "pais": "BR"},
+    "form_endpoint": ""
+  },
+
+  "institucional": {
+    "titulo": "Engenharia com base sólida e visão de longo prazo.",
+    "historia": [
+      "A AZX Construtora foi fundada em Ilhéus (BA) com o propósito de oferecer soluções técnicas de alta qualidade em construção civil, infraestrutura, reabilitação e manutenção, pautadas por princípios sólidos e pelo compromisso com a excelência.",
+      "À frente da empresa está o engenheiro Augusto Zugaib, especialista em estruturas, com trajetória marcada pela liderança em obras de grande porte.",
+      "Dessa experiência nasceu a decisão de empreender: deixar o cargo de gestor para construir um legado próprio e escrever a história da AZX.",
+      "Hoje, a AZX se consolida como referência regional em engenharia estrutural e gestão de obras, aliando conhecimento técnico, visão estratégica e ética profissional em cada contrato."
+    ],
+    "trajetoria": [
+      {"titulo": "Porto Sul · Ilhéus", "papel": "Augusto Zugaib atuou como gestor de contratos do projeto, coordenando as equipes de campo ao longo da execução.", "relacao": "Trajetória do responsável técnico, antes da fundação da AZX", "obra": "porto-sul"},
+      {"titulo": "Resort Fasano Trancoso · Trancoso", "papel": "Augusto Zugaib foi responsável pela execução de toda a pavimentação do condomínio, com equipe em campo.", "relacao": "Trajetória do responsável técnico e da equipe", "obra": "fasano-trancoso"}
+    ],
+    "indicadores": [
+      {"valor": "+7", "rotulo": "anos de atuação profissional", "contexto": "Experiência dos profissionais da AZX no desenvolvimento de projetos e no gerenciamento de obras residenciais, comerciais e industriais, do planejamento à entrega."},
+      {"valor": "+150", "rotulo": "colaboradores sob gestão no projeto Porto Sul", "contexto": "Efetivo coordenado na gestão de contratos do Porto Sul, em Ilhéus — trajetória do responsável técnico antes da AZX."},
+      {"valor": "Ilhéus/BA", "rotulo": "sede e base de operações", "contexto": "Atendimento em Ilhéus e no sul da Bahia, com obras registradas em Itabuna, Itacaré e Trancoso."}
+    ],
+    "pilares": "Solidez, capacidade técnica e excelência na execução.",
+    "missao": "Oferecer soluções de engenharia com excelência técnica, comprometimento e integridade, contribuindo para o desenvolvimento sustentável e para a realização de obras seguras, eficientes e duradouras.",
+    "visao": "Consolidar-se como referência regional em engenharia estrutural, construção e gestão de obras, reconhecida pela qualidade técnica, pela ética profissional e por relações sólidas e duradouras com clientes e parceiros.",
+    "valores_texto": "Responsabilidade em cada projeto, em busca de relações sólidas, soluções eficientes e crescimento sustentável.",
+    "valores": ["Comprometimento", "Excelência técnica", "Ética", "Transparência", "Inovação", "Valorização das pessoas"]
+  },
+
+  "servicos": [
+    {"slug": "edificacoes", "nome": "Edificações", "resumo": "Construção e reforma de edificações residenciais, comerciais e industriais, com gestão integrada da obra.",
+     "itens": ["Construção residencial", "Construção comercial", "Construção industrial", "Reformas e adequações de espaços", "Gestão integrada da obra"],
+     "como": "Do projeto aprovado à entrega: planejamento das etapas, compatibilização dos projetos complementares, execução com acompanhamento técnico e relatórios ao cliente.",
+     "foto": "txai-render-implantacao", "obras": ["txai-itacare", "aeroporto-ilheus-cobertura", "industria-grande-porte"]},
+    {"slug": "infraestrutura", "nome": "Infraestrutura", "resumo": "Pavimentação, recuperação asfáltica, muros e obras de apoio a empreendimentos e áreas operacionais.",
+     "itens": ["Pavimentação", "Recuperação asfáltica", "Muros", "Obras de apoio a empreendimentos e áreas operacionais"],
+     "como": "Frentes organizadas para manter a área atendida em uso, com sinalização, sequência de execução definida e atenção ao acabamento.",
+     "foto": "economart-recuperacao-asfaltica", "obras": ["economart-itabuna", "fasano-trancoso", "muro-industrial"]},
+    {"slug": "reabilitacao", "nome": "Reabilitação", "resumo": "Reparos, recuperação e pintura de edificações existentes, devolvendo funcionalidade e boa apresentação.",
+     "itens": ["Reparos", "Recuperação de edificações", "Pintura"],
+     "como": "Levantamento das patologias no local, definição do escopo e execução planejada para conviver com a rotina de quem usa o prédio.",
+     "foto": "ceep-vista-aerea-2", "obras": ["ceep-ilheus", "industria-grande-porte"]},
+    {"slug": "manutencao", "nome": "Manutenção", "resumo": "Manutenção predial e industrial, reparos em coberturas, linha de vida e serviços gerais.",
+     "itens": ["Manutenção predial", "Manutenção industrial", "Reparos em coberturas", "Linha de vida", "Serviços gerais"],
+     "como": "Atendimento preventivo e corretivo com planejamento compatível com a operação, segurança em altura e organização da frente de trabalho.",
+     "foto": "galpao-industrial-cobertura", "obras": ["cobertura-linha-de-vida", "industria-grande-porte", "aeroporto-ilheus-cobertura"]}
+  ],
+  "etapas_atuacao": ["Concepção", "Planejamento", "Execução", "Gestão"],
+
+  "diferenciais": [
+    {"titulo": "Experiência da equipe", "texto": "Corpo técnico formado por profissionais com graduação em Engenharia Civil e pós-graduações em Gestão de Projetos, Segurança do Trabalho e Meio Ambiente, em constante atualização em cursos e eventos da área."},
+    {"titulo": "Atendimento diferenciado", "texto": "Cada obra é tratada de forma única. Atendemos no local e no horário mais convenientes para o cliente e cuidamos dos trâmites legais junto aos órgãos aprovadores."},
+    {"titulo": "Foco no cliente", "texto": "Entendemos as necessidades de cada contratante e as traduzimos em soluções personalizadas, com custo-benefício adequado e prazos compatíveis com a operação do cliente."},
+    {"titulo": "Controle de custos", "texto": "Os projetos complementares passam por análise de compatibilidade para identificar interferências antes da execução, reduzindo retrabalho e imprevistos durante a obra."}
+  ],
+
+  "sustentabilidade": {
+    "intro": "Executar com responsabilidade ambiental faz parte do nosso método de trabalho. Buscamos o uso racional dos recursos naturais e a redução dos impactos das obras sobre o entorno e os ecossistemas.",
+    "acoes": [
+      {"titulo": "Gestão de resíduos", "texto": "Elaboração e implementação de planos de gestão de resíduos nos centros de trabalho.", "na_pratica": "Separação no canteiro, destinação correta e redução de desperdício de material."},
+      {"titulo": "Conscientização", "texto": "Sensibilização de todos os colaboradores para as temáticas ambientais e para práticas responsáveis no canteiro.", "na_pratica": "Orientação das equipes sobre cuidado com o entorno, limpeza e uso racional de água e energia."},
+      {"titulo": "Gestão da qualidade", "texto": "Coordenação de programas e supervisão dos sistemas de gestão.", "na_pratica": "Conferências por etapa e registro do que foi executado, com relatórios ao cliente."},
+      {"titulo": "Formação contínua", "texto": "Formação contínua das equipes em matéria de qualidade.", "na_pratica": "Atualização técnica do corpo técnico em cursos e eventos da área."}
+    ]
+  },
+
+  "segmentos": [
+    {"slug": "industrias", "nome": "Indústrias", "servicos": "Construção, manutenção e pintura, muros, reparos em coberturas e instalação de linha de vida.", "obras": ["industria-grande-porte", "muro-industrial", "cobertura-linha-de-vida"], "foto": "muro-industrial-1"},
+    {"slug": "comercio", "nome": "Centros comerciais e supermercados", "servicos": "Recuperação de pavimentos e estacionamentos, reparos e manutenção predial.", "obras": ["economart-itabuna"], "foto": "economart-recuperacao-asfaltica"},
+    {"slug": "aeroportos", "nome": "Aeroportos", "servicos": "Coberturas, manutenção predial, reparos em fachadas e serviços de infraestrutura de apoio — com obra executada no Aeroporto de Ilhéus.", "obras": ["aeroporto-ilheus-cobertura"], "foto": "aeroporto-ilheus-cobertura"},
+    {"slug": "condominios", "nome": "Condomínios e empreendimentos imobiliários", "servicos": "Pavimentação, muros, reabilitação e pintura de áreas comuns e edificações.", "obras": ["fasano-trancoso", "txai-itacare"], "foto": "fasano-acesso-pavimentado"},
+    {"slug": "corporativo", "nome": "Empresas e instalações corporativas", "servicos": "Reformas, adequações de espaços e manutenção preventiva e corretiva.", "obras": ["ceep-ilheus", "porto-sul"], "foto": "ceep-vista-aerea-1"}
+  ],
+
+  "obras": [
+    {"slug": "txai-itacare", "n": "01", "titulo": "Obra TXAI Itacaré", "local": "Itacaré — Bahia", "cidade": "Itacaré",
+     "frente": "edificacoes", "categoria": "Edificações · Residencial", "status": "Em andamento", "relacao": "azx",
+     "resumo": "Construção residencial no Lote 16 do TXAI, em Itacaré.",
+     "escopo": ["Construção residencial no Lote 16", "Implantação do canteiro de obras", "Gabarito e locação", "Armação das sapatas", "Acompanhamento técnico e relatórios semanais ao cliente"],
+     "contexto": "Canteiro de obras implantado, gabarito em execução e armação das sapatas em andamento, com acompanhamento técnico e relatórios semanais ao cliente. A AZX é responsável pela execução da obra, conforme o projeto arquitetônico.",
+     "capa": "txai-vista-aerea-lote16",
+     "galeria": [{"img": "txai-vista-aerea-lote16", "legenda": "Vista aérea com a demarcação do Lote 16 no TXAI, em Itacaré.", "tipo": "registro"}],
+     "projeto": {"titulo": "Arquitetura integrada à paisagem de Itacaré.", "texto": "Residência com grandes vãos envidraçados, cobertura em madeira, revestimentos em pedra natural, deck e piscina de borda infinita.",
+       "imagens": [
+         {"img": "txai-render-piscina", "legenda": "Imagem ilustrativa do projeto arquitetônico — fachada com piscina de borda infinita."},
+         {"img": "txai-render-implantacao", "legenda": "Imagem ilustrativa do projeto arquitetônico — implantação na vegetação."},
+         {"img": "txai-render-interior", "legenda": "Imagem ilustrativa do projeto arquitetônico — ambiente interno com madeira e pedra."}
+       ]},
+     "segmentos": ["residencia", "condominios"]},
+    {"slug": "economart-itabuna", "n": "02", "titulo": "Recuperação asfáltica Economart", "local": "Itabuna — Bahia", "cidade": "Itabuna",
+     "frente": "infraestrutura", "categoria": "Infraestrutura · Pavimentação", "status": "Obra recente", "relacao": "azx",
+     "resumo": "Recuperação asfáltica em diversos pontos, recompondo as condições de pavimentação.",
+     "escopo": ["Recuperação asfáltica em diversos pontos", "Recomposição das condições de pavimentação", "Recuperação da funcionalidade e da segurança das áreas atendidas"],
+     "contexto": "Execução de serviços de recuperação asfáltica em diversos pontos, com foco na recomposição das condições de pavimentação, funcionalidade e segurança das áreas atendidas.",
+     "capa": "economart-recuperacao-asfaltica",
+     "galeria": [{"img": "economart-recuperacao-asfaltica", "legenda": "Equipe AZX executando a recomposição do pavimento.", "tipo": "registro"}],
+     "segmentos": ["comercio"]},
+    {"slug": "aeroporto-ilheus-cobertura", "n": "03", "titulo": "Execução de cobertura no Aeroporto de Ilhéus", "local": "Ilhéus — Bahia", "cidade": "Ilhéus",
+     "frente": "edificacoes", "categoria": "Edificações · Cobertura", "status": "Obra recente", "relacao": "azx",
+     "resumo": "Cobertura executada em ambiente aeroportuário em operação.",
+     "escopo": ["Execução de cobertura", "Planejamento da frente de trabalho em ambiente aeroportuário", "Segurança e organização do canteiro"],
+     "contexto": "Execução de cobertura no Aeroporto de Ilhéus, com serviços realizados em ambiente aeroportuário, exigindo planejamento, segurança e organização da frente de trabalho.",
+     "capa": "aeroporto-ilheus-cobertura",
+     "galeria": [{"img": "aeroporto-ilheus-cobertura", "legenda": "Cobertura executada na área de acesso do Aeroporto de Ilhéus.", "tipo": "registro"}],
+     "segmentos": ["aeroportos"]},
+    {"slug": "fasano-trancoso", "n": "04", "titulo": "Resort Fasano Trancoso", "local": "Trancoso — Bahia", "cidade": "Trancoso",
+     "frente": "infraestrutura", "categoria": "Infraestrutura · Pavimentação", "status": "", "relacao": "trajetoria",
+     "relacao_texto": "Trajetória técnica: execução de toda a pavimentação sob responsabilidade do engenheiro Augusto Zugaib, com equipe própria em campo.",
+     "resumo": "Pavimentação do condomínio com equipe em campo e padrão de acabamento de alto padrão.",
+     "escopo": ["Execução da pavimentação do Condomínio Resort Fasano Trancoso", "Equipe própria em campo", "Padrão de acabamento de empreendimento de alto padrão"],
+     "contexto": "Execução da pavimentação do Condomínio Resort Fasano Trancoso, com equipe própria em campo e atenção ao padrão de acabamento exigido por um empreendimento de alto padrão.",
+     "capa": "fasano-acesso-pavimentado",
+     "galeria": [
+       {"img": "fasano-acesso-pavimentado", "legenda": "Via pavimentada em meio à vegetação do condomínio.", "tipo": "registro"},
+       {"img": "fasano-equipe-campo", "legenda": "Equipe em campo na frente de pavimentação.", "tipo": "registro"}],
+     "segmentos": ["condominios"]},
+    {"slug": "porto-sul", "n": "05", "titulo": "Porto Sul", "local": "Ilhéus — Bahia", "cidade": "Ilhéus",
+     "frente": "gestao", "categoria": "Gestão de contratos", "status": "", "relacao": "trajetoria",
+     "relacao_texto": "Trajetória técnica: gestão de contratos exercida pelo engenheiro Augusto Zugaib antes da fundação da AZX.",
+     "resumo": "Gestão de contratos com efetivo superior a 150 colaboradores.",
+     "escopo": ["Gestão de contratos", "Coordenação das equipes de campo", "Efetivo superior a 150 colaboradores"],
+     "contexto": "Gestão de contratos do projeto Porto Sul, com efetivo superior a 150 colaboradores e coordenação das equipes de campo ao longo da execução.",
+     "destaque": {"valor": "+150", "rotulo": "colaboradores no efetivo"},
+     "capa": "porto-sul-equipe",
+     "galeria": [
+       {"img": "porto-sul-equipe", "legenda": "Equipe técnica e de campo na frente de obra.", "tipo": "registro"},
+       {"img": "porto-sul-frente", "legenda": "Frente de trabalho e mobilização das equipes.", "tipo": "registro"}],
+     "segmentos": ["corporativo", "industrias"]},
+    {"slug": "ceep-ilheus", "n": "06", "titulo": "Centro Estadual de Educação Profissional", "local": "Ilhéus — Bahia", "cidade": "Ilhéus",
+     "frente": "reabilitacao", "categoria": "Reabilitação · Pintura", "status": "", "relacao": "azx",
+     "resumo": "Reparos e pintura para conservação das instalações de ensino.",
+     "escopo": ["Serviços de reparos", "Pintura", "Conservação das instalações de ensino"],
+     "contexto": "Serviços de reparos e pintura no Centro Estadual de Educação Profissional, contribuindo para a conservação e a boa apresentação das instalações de ensino.",
+     "capa": "ceep-vista-aerea-2",
+     "galeria": [
+       {"img": "ceep-vista-aerea-2", "legenda": "Vista aérea do conjunto escolar e das quadras.", "tipo": "registro"},
+       {"img": "ceep-vista-aerea-1", "legenda": "Blocos de ensino e áreas esportivas atendidos.", "tipo": "registro"}],
+     "segmentos": ["corporativo"]},
+    {"slug": "industria-grande-porte", "n": "07", "titulo": "Serviços em indústria de grande porte", "local": "Ilhéus — Bahia", "cidade": "Ilhéus",
+     "frente": "manutencao", "categoria": "Manutenção industrial", "status": "", "relacao": "azx",
+     "resumo": "Construção, manutenção, pintura e serviços gerais em planta industrial.",
+     "escopo": ["Construção", "Manutenção", "Pintura", "Serviços gerais"],
+     "contexto": "Serviços de construção, manutenção, pintura e serviços gerais em indústria de grande porte, atendendo às demandas de conservação e adequação das instalações.",
+     "capa": "industria-fachada",
+     "galeria": [
+       {"img": "industria-fachada", "legenda": "Edificação de apoio na planta industrial atendida.", "tipo": "registro"},
+       {"img": "industria-equipe-servicos", "legenda": "Equipe AZX em serviços gerais na área industrial.", "tipo": "registro"}],
+     "segmentos": ["industrias"]},
+    {"slug": "muro-industrial", "n": "08", "titulo": "Execução de muro industrial", "local": "Ilhéus — Bahia", "cidade": "Ilhéus",
+     "frente": "infraestrutura", "categoria": "Construção industrial", "status": "", "relacao": "azx",
+     "resumo": "Muro em alvenaria de blocos de concreto com alinhamento, prumo e acabamento.",
+     "escopo": ["Alvenaria de blocos de concreto", "Controle de alinhamento e prumo", "Acabamento compatível com o ambiente industrial"],
+     "contexto": "Execução de muro em indústria de grande porte, em alvenaria de blocos de concreto, com alinhamento, prumo e acabamento compatíveis com o ambiente industrial.",
+     "capa": "muro-industrial-1",
+     "galeria": [
+       {"img": "muro-industrial-1", "legenda": "Alvenaria de blocos de concreto em toda a altura do galpão.", "tipo": "registro"},
+       {"img": "muro-industrial-2", "legenda": "Alinhamento dos blocos e amarração com a estrutura.", "tipo": "registro"},
+       {"img": "muro-industrial-3", "legenda": "Detalhe do prumo e do acabamento da alvenaria.", "tipo": "registro"}],
+     "segmentos": ["industrias"]},
+    {"slug": "cobertura-linha-de-vida", "n": "09", "titulo": "Reparos em cobertura e linha de vida", "local": "Ilhéus — Bahia", "cidade": "Ilhéus",
+     "frente": "manutencao", "categoria": "Manutenção · Segurança em altura", "status": "", "relacao": "azx",
+     "resumo": "Reparos no telhado e instalação de linha de vida em fábrica.",
+     "escopo": ["Reparos no telhado", "Instalação de linha de vida", "Segurança das equipes em trabalho em altura"],
+     "contexto": "Reparos no telhado e instalação de linha de vida em fábrica, reforçando a integridade da cobertura e a segurança das equipes em atividades de trabalho em altura.",
+     "capa": "galpao-industrial-cobertura",
+     "galeria": [
+       {"img": "galpao-industrial-cobertura", "legenda": "Galpão da fábrica atendida, com a cobertura recuperada.", "tipo": "registro"},
+       {"img": "fabrica-linha-de-vida", "legenda": "Vista externa da unidade fabril atendida.", "tipo": "registro"}],
+     "segmentos": ["industrias"]}
+  ],
+
+  "camadas": [
+    {"id": "fundacao", "nome": "Fundação", "pergunta": "O que precisa ser conferido antes de concretar?",
+     "explicacao": "Antes do concreto, a equipe confere se a casa está no lugar certo do terreno (gabarito, eixos e níveis), se as sapatas têm as medidas do projeto estrutural, se a armadura tem as barras, os espaçamentos e o afastamento das formas indicados, e se os arranques dos pilares estão posicionados. Depois de concretado, corrigir é caro — por isso a conferência vem antes.",
+     "prova": {"img": "txai-vista-aerea-lote16", "obra": "txai-itacare", "legenda": "Obra TXAI Itacaré · Lote 16 — gabarito e armação das sapatas em andamento, com relatórios semanais ao cliente."}},
+    {"id": "estrutura", "nome": "Estrutura", "pergunta": "Como saber se pilares, vigas e paredes seguem o projeto?",
+     "explicacao": "Pilares e vigas são conferidos em prumo, alinhamento e armadura antes de cada concretagem. Os projetos complementares — elétrico e hidráulico, por exemplo — são compatibilizados antes da execução, para que nenhuma tubulação precise quebrar a estrutura depois. Na alvenaria, cada fiada é controlada em alinhamento e prumo.",
+     "prova": {"img": "muro-industrial-2", "obra": "muro-industrial", "legenda": "Execução de muro industrial · Ilhéus — alvenaria de blocos de concreto com alinhamento e prumo controlados."}},
+    {"id": "cobertura", "nome": "Cobertura", "pergunta": "Como planejar o serviço em um local em operação?",
+     "explicacao": "Em um local que não pode parar, a cobertura é executada por frentes: a área de trabalho é isolada, os horários e acessos são combinados com a operação, o material chega na sequência de uso e a equipe trabalha com proteção para serviços em altura.",
+     "prova": {"img": "aeroporto-ilheus-cobertura", "obra": "aeroporto-ilheus-cobertura", "legenda": "Execução de cobertura no Aeroporto de Ilhéus — serviço em ambiente aeroportuário, com planejamento e organização da frente de trabalho."}},
+    {"id": "acabamento", "nome": "Acabamento", "pergunta": "O que faz um acabamento durar?",
+     "explicacao": "Acabamento que dura depende do que está por baixo: base regularizada, caimentos corretos, materiais compatíveis entre si e cura respeitada. Esquadrias, revestimentos, pavimentos e pintura entram por último, sobre uma obra que já foi conferida camada por camada.",
+     "prova": {"img": "fasano-acesso-pavimentado", "obra": "fasano-trancoso", "legenda": "Resort Fasano Trancoso — pavimentação com padrão de acabamento de alto padrão (trajetória técnica da equipe)."}}
+  ],
+
+  "desafios": [
+    {"id": "residencia", "nome": "Residência", "obras": ["txai-itacare"], "servico": "Construção residencial"},
+    {"id": "comercio", "nome": "Comércio", "obras": ["economart-itabuna"], "servico": "Recuperação de pavimentos e estacionamentos"},
+    {"id": "industrias", "nome": "Indústria", "obras": ["industria-grande-porte", "muro-industrial", "cobertura-linha-de-vida"], "servico": "Manutenção industrial"},
+    {"id": "condominios", "nome": "Condomínio", "obras": ["fasano-trancoso", "txai-itacare"], "servico": "Pavimentação"},
+    {"id": "aeroportos", "nome": "Aeroporto", "obras": ["aeroporto-ilheus-cobertura"], "servico": "Coberturas"},
+    {"id": "corporativo", "nome": "Empresa ou instituição", "obras": ["ceep-ilheus", "porto-sul"], "servico": "Reformas e adequações de espaços"}
+  ],
+  "cidades": ["Ilhéus", "Itabuna", "Itacaré", "Uruçuca", "Una", "Canavieiras", "Porto Seguro / Trancoso", "Outra cidade"],
+  "lista_servicos": ["Construção residencial", "Construção comercial", "Construção industrial", "Reformas e adequações de espaços", "Pavimentação", "Recuperação de pavimentos e estacionamentos", "Muros", "Reparos e recuperação", "Pintura", "Manutenção predial", "Manutenção industrial", "Coberturas", "Linha de vida", "Serviços gerais", "Ainda não sei — quero orientação"],
+  "estagios": ["Tenho uma ideia e quero orientação", "Tenho projeto e quero orçamento", "Obra em andamento que precisa de apoio", "Manutenção ou reparo em local em operação"],
+
+  "marcas": [
+    {"arquivo": "fasano.png", "nome": "Fasano Trancoso"},
+    {"arquivo": "forever-oceans.png", "nome": "Forever Oceans"},
+    {"arquivo": "wdc-networks.png", "nome": "WDC Networks"},
+    {"arquivo": "daten.png", "nome": "Daten"},
+    {"arquivo": "panda.png", "nome": "Panda Engenharia e Construção"},
+    {"arquivo": "pejota.png", "nome": "Pejota Construções"},
+    {"arquivo": "ofi.png", "nome": "OFI"},
+    {"arquivo": "hp-terraplenagens.png", "nome": "HP Terraplenagens e Pavimentações"}
+  ]
+}

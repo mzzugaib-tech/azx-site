@@ -1,0 +1,175 @@
+{
+ "fasano-acesso-pavimentado": {
+  "w": 1600,
+  "h": 900,
+  "src": "img-001-000.jpg",
+  "sizes": [
+   640,
+   1280
+  ]
+ },
+ "galpao-industrial-cobertura": {
+  "w": 1600,
+  "h": 794,
+  "src": "img-004-003.jpg",
+  "sizes": [
+   640,
+   1280
+  ]
+ },
+ "industria-equipe-servicos": {
+  "w": 900,
+  "h": 1600,
+  "src": "img-005-004.jpg",
+  "sizes": [
+   640
+  ]
+ },
+ "porto-sul-frente": {
+  "w": 1600,
+  "h": 1200,
+  "src": "img-007-005.jpg",
+  "sizes": [
+   640,
+   1280
+  ]
+ },
+ "txai-vista-aerea-lote16": {
+  "w": 1448,
+  "h": 991,
+  "src": "img-008-006.jpg",
+  "sizes": [
+   640,
+   1280
+  ]
+ },
+ "txai-render-piscina": {
+  "w": 1600,
+  "h": 900,
+  "src": "img-009-007.jpg",
+  "sizes": [
+   640,
+   1280
+  ]
+ },
+ "txai-render-implantacao": {
+  "w": 1600,
+  "h": 900,
+  "src": "img-009-008.jpg",
+  "sizes": [
+   640,
+   1280
+  ]
+ },
+ "txai-render-interior": {
+  "w": 1600,
+  "h": 900,
+  "src": "img-009-009.jpg",
+  "sizes": [
+   640,
+   1280
+  ]
+ },
+ "economart-recuperacao-asfaltica": {
+  "w": 1317,
+  "h": 2341,
+  "src": "img-010-010.jpg",
+  "sizes": [
+   640,
+   1280
+  ]
+ },
+ "aeroporto-ilheus-cobertura": {
+  "w": 1920,
+  "h": 1440,
+  "src": "img-011-011.jpg",
+  "sizes": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ "fasano-equipe-campo": {
+  "w": 1600,
+  "h": 1200,
+  "src": "img-012-013.jpg",
+  "sizes": [
+   640,
+   1280
+  ]
+ },
+ "porto-sul-equipe": {
+  "w": 1600,
+  "h": 1200,
+  "src": "img-013-014.jpg",
+  "sizes": [
+   640,
+   1280
+  ]
+ },
+ "ceep-vista-aerea-1": {
+  "w": 2000,
+  "h": 1500,
+  "src": "img-014-016.jpg",
+  "sizes": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ "ceep-vista-aerea-2": {
+  "w": 2000,
+  "h": 1500,
+  "src": "img-014-017.jpg",
+  "sizes": [
+   640,
+   1280,
+   1920
+  ]
+ },
+ "industria-fachada": {
+  "w": 1600,
+  "h": 1200,
+  "src": "img-015-018.jpg",
+  "sizes": [
+   640,
+   1280
+  ]
+ },
+ "muro-industrial-1": {
+  "w": 1476,
+  "h": 2100,
+  "src": "img-016-020.jpg",
+  "sizes": [
+   640,
+   1280
+  ]
+ },
+ "muro-industrial-2": {
+  "w": 1476,
+  "h": 1200,
+  "src": "img-016-021.jpg",
+  "sizes": [
+   640,
+   1280
+  ]
+ },
+ "muro-industrial-3": {
+  "w": 1476,
+  "h": 1200,
+  "src": "img-016-022.jpg",
+  "sizes": [
+   640,
+   1280
+  ]
+ },
+ "fabrica-linha-de-vida": {
+  "w": 1600,
+  "h": 868,
+  "src": "img-017-024.jpg",
+  "sizes": [
+   640,
+   1280
+  ]
+ }
+}
